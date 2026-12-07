@@ -1,6 +1,7 @@
 # 从第一性原理学习 AI
 从数字信号到 GPT-2，再到现代大模型和 Agent。目标是理解、实现、验证和解释算法，而非记忆框架 API。
 
+- [第一课：标量量化](labs/01/01-01/TASK.md)
 - [完整路线](ROADMAP.md)
 - [Codex 审查规范](AGENTS.md)
 - [学习进度](PROGRESS.md)
